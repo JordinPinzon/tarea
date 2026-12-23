@@ -1,0 +1,106 @@
+:root {
+    --primario: #4f46e5;
+    --fondo: #f1f5f9;
+    --texto: #1e293b;
+    --suave: #64748b;
+    --borde: #e2e8f0;
+    --error: #dc2626;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding: 40px 16px;
+    font-family: system-ui, Arial, sans-serif;
+    background: var(--fondo);
+    color: var(--texto);
+}
+
+.tarjeta {
+    width: 100%;
+    max-width: 480px;
+    background: white;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+h1 {
+    margin-top: 0;
+}
+
+.formulario {
+    display: flex;
+    gap: 8px;
+}
+
+.formulario input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid var(--borde);
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+button {
+    padding: 12px 16px;
+    border: none;
+    border-radius: 8px;
+    background: var(--primario);
+    color: white;
+    font-size: 1rem;
+    cursor: pointer;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+#mensaje {
+    color: var(--error);
+    min-height: 1.2em;
+    margin: 8px 0;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+    padding: 12px 0;
+    border-bottom: 1px solid var(--borde);
+}
+
+li span {
+    flex: 1;
+    cursor: pointer;
+}
+
+.hecha span {
+    text-decoration: line-through;
+    color: var(--suave);
+}
+
+.borrar {
+    background: transparent;
+    color: var(--error);
+    padding: 4px 8px;
+}
+
+#contador {
+    color: var(--suave);
+    margin-bottom: 0;
+}
